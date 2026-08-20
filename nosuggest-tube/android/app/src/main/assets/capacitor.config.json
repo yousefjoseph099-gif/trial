@@ -1,0 +1,10 @@
+{
+	"appId": "com.focustube.app",
+	"appName": "FocusTube",
+	"webDir": "www",
+	"plugins": {
+		"CapacitorHttp": {
+			"enabled": true
+		}
+	}
+}
